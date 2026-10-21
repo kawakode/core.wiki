@@ -6,8 +6,7 @@ réglage de performance est gardé seulement s'il paie sur la mesure.
 ## Core face à Firefox officiel (Linux)
 
 **Tests du 20 octobre 2026.** Core 153.5.0 en build PGO + LTO
-(`scripts/pgo/build.sh`) contre le Firefox officiel de Mozilla (lui aussi PGO
-+ LTO), sur la même machine Linux. Médianes de plusieurs passes, pilotées par
+(`scripts/pgo/build.sh`) contre le Firefox officiel de Mozilla (lui aussi PGO + LTO), sur la même machine Linux. Médianes de plusieurs passes, pilotées par
 WebDriver.
 
 | Mesure | Core | Firefox officiel | Écart |
